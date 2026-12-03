@@ -103,7 +103,7 @@ section,[id]{scroll-margin-top:16px}
 .bubble--en{background:var(--white);color:var(--ink);border-bottom-left-radius:6px}
 .bubble--pt{background:var(--cobalt);color:var(--white);border-bottom-right-radius:6px}
 .collage .b1{position:absolute;left:0;top:8px;z-index:2}
-.collage .b2{position:absolute;right:0;top:86px;z-index:2}
+.collage .b2{position:absolute;right:0;top:60px;z-index:2}
 .collage .s1{position:absolute;right:2%;bottom:6px;z-index:3;transform:rotate(-7deg);font-size:24px}
 .collage .s2{position:absolute;left:4%;bottom:64px;z-index:3;transform:rotate(5deg);font-size:17px;padding:8px 13px 9px}
 
@@ -217,13 +217,14 @@ section,[id]{scroll-margin-top:16px}
   .hero h1{font-size:clamp(36px,10.6vw,46px)}
   .hero__ctas .btn{width:100%;font-size:17px;padding:14px 20px}
   .hero__alt{text-align:center}
-  .collage{padding:62px 0 40px}
-  .arch{width:68%}
-  .collage .b1{top:0}
-  .collage .b2{top:58px}
-  .bubble{font-size:15px;max-width:210px}
-  .collage .s1{font-size:20px;bottom:10px;right:0}
-  .collage .s2{left:0;bottom:70px;font-size:15px}
+  /* celular: os balões ficam em cima da foto, fora dela, para não cobrir o rosto */
+  .collage{padding:0 0 56px}
+  .arch{width:68%;margin-top:18px}
+  .collage .b1,.collage .b2{position:relative;top:auto;left:auto;right:auto;width:fit-content}
+  .collage .b2{margin:8px 0 0 auto}
+  .bubble{font-size:15px;max-width:230px}
+  .collage .s1{font-size:20px;bottom:0;right:0}
+  .collage .s2{left:0;bottom:40px;font-size:15px}
   .fit{padding:28px 20px 30px}
   .checks li{grid-template-columns:32px minmax(0,1fr);gap:14px}
   .checks svg{width:32px;height:32px}
