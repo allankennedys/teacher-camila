@@ -246,6 +246,25 @@ section,[id]{scroll-margin-top:16px}
   .hero__ctas .btn svg{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* celular: foto larga no topo do bloco, igual ao site da Teacher Jeny (03/12) */
+@media (max-width:600px){
+  .hero{display:flex;flex-direction:column;padding:0 0 26px;gap:0}
+  .hero__copy{display:contents}
+  .collage{order:0;padding:0;max-width:none;width:100%}
+  .collage .b1,.collage .b2{display:none}
+  .arch{width:100%;aspect-ratio:1/1;margin:0}
+  .arch::before{display:none}
+  .arch .foto{border-radius:0}
+  .collage .s2{left:16px;bottom:22px}
+  .collage .s1{right:14px;bottom:-16px}
+  .handle,.hero h1,.hero__copy>p,.hero__ctas{margin-left:20px;margin-right:20px}
+  .handle{order:1;margin-top:34px;margin-bottom:12px;align-self:flex-start}
+  .handle__av{display:none}
+  .hero h1{order:2}
+  .hero__copy>p{order:3}
+  .hero__ctas{order:4;margin-top:24px}
+}
 </style>
 </head>
 <body>
