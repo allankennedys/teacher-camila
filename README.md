@@ -8,7 +8,7 @@ HTML e CSS estáticos, sem build. Para ver localmente, abra o `index.html` no na
 
 ## Pendências
 
-- Foto da Camila: hoje os blocos `.foto--sem` mostram a inicial "C". Com a foto em `img/camila.jpg`, trocar pelos `<img>` indicados nos comentários do HTML.
+- Foto: `img/camila.jpg` é uma selfie do Instagram (1080x1080). Se vierem fotos melhores, basta substituir o arquivo e ajustar `--foco`/`--zoom` no CSS.
 - Bio real, público, formato (online ou presencial), turmas ou aulas individuais, horários e valores.
 - Depoimentos e dúvidas frequentes (no site da Victoria havia essas seções; voltam quando houver informação).
 - Publicação: repositório, GitHub Pages e domínio.
